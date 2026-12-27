@@ -1,10 +1,14 @@
-# stuffnshit
-Personal repo for my shitty "indie" self-instructed projects.
-(I guess that if some of them get to be decent enough they could deserve their own repos but idfk).
+sudo ls -lh /mnt/arch/var/cache/pacman/pkg/linux-7.3.9.arch1-1-x86_64.pkg.tar.zst
 
-c4nt3l1.com website coming soon!!!
+sudo mount --bind /dev /mnt/arch/dev
+sudo mount --bind /dev/pts /mnt/arch/dev/pts
+sudo mount -t proc proc /mnt/arch/proc
+sudo mount -t sysfs sys /mnt/arch/sys
+sudo chroot /mnt/arch pacman -U --noconfirm /var/cache/pacman/pkg/linux-7.3.9.arch1-1-x86_64.pkg.tar.zst
+
+sudo chroot /mnt/arch mkinitcpio -P
 
 
-AI SLOP for one specific piece of shit:
 
-sudo mkdir -p /mnt/arch && sudo mount /dev/nvme0n1p2 /mnt/arch && sudo mount /dev/nvme0n1p1 /mnt/arch/boot && ls -lh /mnt/arch/boot/vmlinuz-linux
+
+ls -lh /mnt/arch/boot/vmlinuz-linux
